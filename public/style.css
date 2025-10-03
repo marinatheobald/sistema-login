@@ -1,0 +1,91 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fundo animado */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #6a0dad 0%, #8c3fbf 40%, #d16ba5 70%, #d8b4e2 100%);
+  background-size: 300% 300%;
+  animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Container central */
+.page-wrap {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card branco */
+.card {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 14px;
+  padding: 30px 28px;
+  box-shadow: 0 12px 40px rgba(10, 10, 20, 0.25);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Título */
+.title {
+  font-size: 22px;
+  color: #2e2e2e;
+  margin-bottom: 18px;
+  letter-spacing: 0.3px;
+  font-weight: bold;
+}
+
+/* Form */
+.form {
+  margin-top: 6px;
+}
+
+/* Grupo de inputs */
+.input-group {
+  text-align: left;
+  margin-bottom: 14px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  color: #6e6e6e;
+  margin-bottom: 6px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ece9f4;
+  background: #fbfbfd;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus {
+  border: 1px so
+
+}
+
